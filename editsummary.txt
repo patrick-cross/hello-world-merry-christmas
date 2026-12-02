@@ -1,0 +1,5 @@
+Draw the Christmas tree on the page
+- Replaced the Hello World heading, snowman and text with a "Merry Christmas" heading and an inline SVG tree (id="tree"): three green tiers, brown trunk, yellow star.
+- Tree scales with the screen (about min(80vw, 420px), also limited by screen height); heading is smaller on phones and short screens.
+- Kept the gradient background and falling snow; snow stays behind the tree.
+- Added CLAUDE.md (stack and rules) and this edit log.
