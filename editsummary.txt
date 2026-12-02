@@ -1,3 +1,9 @@
+Design the "ornaments for fun" logo
+- Replaced the visible "Merry Christmas" heading with an inline SVG logo (class "logo", viewBox 0 0 300 90) inside the h1: red bauble with a gold cap, green band and shine, holly sprig, white "ornaments" and gold "for fun" wordmark. The SVG title "ornaments for fun" names the h1 for screen readers.
+- Logo is about min(70vw, 320px) wide, min(60vw, 200px) on phones and short screens; the tree's height limit now leaves room for it (100vh - 140px, or 100vh - 90px on small screens).
+- Favicon is now the bauble as an SVG data URI.
+- Tree, snow and background unchanged.
+
 Draw the Christmas tree on the page
 - Replaced the Hello World heading, snowman and text with a "Merry Christmas" heading and an inline SVG tree (id="tree"): three green tiers, brown trunk, yellow star.
 - Tree scales with the screen (about min(80vw, 420px), also limited by screen height); heading is smaller on phones and short screens.
